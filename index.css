@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.432), rgba(128, 0, 128, 0.644));
+    color: white;
+    height: 100vh;
+    background-repeat: no-repeat;
+    overflow: hidden;
+   /* background -size: cover; */
+    /* background-image: url(./image/WhatsApp\ Image\ 2025-09-19\ at\ 12.06.58\ PM.jpeg) ; */
+
+}
+
+.ass{
+    text-align: center;
+    margin-top: 120px;
+    
+}
+
+h1{
+    letter-spacing: 4px;
+    font-size: 22px;
+    margin-bottom: 50px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.568);
+    justify-content: center;
+    padding-top: 200px;
+     box-shadow: 0 5px 15px black;
+    transition: all .2s ease-in;
+}
+
+
+.countdown{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+   
+}
+
+.box{
+    background: #2c2f4a;
+    padding: 25px;
+    border-radius: r4fec2r10px;width: 120px;
+    box-shadow: 0px 8px 15px blueviolet;
+
+}
+    
+
+
+.box span {
+    display: block;
+    font-size: 40px;
+    font-weight: bold;
+    color: #ff4f7b;
+    text-align: center;
+ 
+}
+
+.box p{
+    margin-top: 8px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #aaa;
+    text-align: center;
+    nav-down: auto 3px;
+      box-shadow: 0 5px 15px black;
+    transition: all .2s ease-in; 
+}
